@@ -17,7 +17,7 @@ python3 hello.py
 You should see:
 
 ```
-Hello, world!
+hello world from Glenn
 ```
 
 ## Optional: virtual environment
